@@ -7,5 +7,10 @@
   },
   "author": "B2205902 Lam Hoang Quan",
   "license": "ISC",
-  "description": ""
+  "description": "",
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^5.1.0",
+    "mongodb": "^6.20.0"
+  }
 }
